@@ -6,8 +6,14 @@
   const MANIFEST_EXT_RE = /\.(m3u8|mpd)(\?|#|$)/i;
   const MANIFEST_MIME_RE = /(mpegurl|vnd\.apple\.mpegurl|dash\+xml)/i;
 
+  /* v3.3 — segment kalıpları genişletildi (site-bağımsız, "her sitede çalış" ilkesi):
+   *   `.m4o/.mka`       : fragmented-MP4 / DASH parça uzantıları (bazı CDN'ler)
+   *   `.sra.N`          : NAVER/WARP audio parçaları (`foo.mp4.sra.1`)
+   *   `ext.<a>-<b>`     : boyut-aralıklı parça adları (`movie.mp4.0-99`, `x.m4a.5-7`)
+   *   `(audio|video)_N` : DASH ayrıt dosyaları (`audio_128k-00034.m4a`, `video-1080p-7.m4s`)
+   * Gerçek tam dosyalar (`song.mp3`, `podcast.m4a` — sayı/aralık yok) eskisi gibi DOSYA kalır. */
   const SEGMENT_RE =
-    /\.(ts|m4s|cmfv|cmfa|f4s|f4v)(\?|#|$)|\/(seg|segment|segments|frag|fragment|chunk|chunks)[\/_-]\d+|([\/_-](seg|frag|chunk|init)[_-]?\d+\.(mp4|m4a|m4v|aac|webm|vtt))|googlevideo\.com\/videoplayback\?(?=.*(&|\?)(range|rn|sq)=)|video\.twimg\.com\/.+\/(aud|vid)\/\d+x?\d*\/[^?]+\.(m4s|aac|mp4s)/i;
+    /\.(ts|m4s|cmfv|cmfa|f4s|f4v|m4o|mka|mks)(\?|#|$)|\.(sra|m3u8m)\.\d+(\?|#|$)|\.(?:mp4|m4a|aac|webm|ogg|opus|mkv)\.\d+-\d+(\?|#|$)|\/(seg|segment|segments|frag|fragment|chunk|chunks)[\/_-]\d+|([\/_-](seg|frag|chunk|init|audio|video|aud|vid)[-_]?\d[\w.-]*\.(mp4|m4a|m4v|aac|webm|vtt))|googlevideo\.com\/videoplayback\?(?=.*(&|\?)(range|rn|sq)=)|video\.twimg\.com\/.+\/(aud|vid)\/\d+x?\d*\/[^?]+\.(m4s|aac|mp4s)/i;
 
   const TRACKING_NOISE_RE =
     /\.(js|css|json|woff2?|ttf|otf|svg|ico)(\?|#|$)|\/(analytics|ptracking|log_event|stats\/qoe|stats\/watchtime|heartbeat|beacon|pixel)\b/i;
