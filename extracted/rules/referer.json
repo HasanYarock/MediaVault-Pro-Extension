@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Referer", "operation": "set", "value": "https://www.bilibili.com/" },
+        { "header": "Origin", "operation": "set", "value": "https://www.bilibili.com" }
+      ]
+    },
+    "condition": {
+      "requestDomains": ["bilivideo.com", "bilivideo.cn", "hdslb.com", "bilibili.com"],
+      "resourceTypes": ["media", "xmlhttprequest", "image", "other"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 2,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Origin", "operation": "set", "value": "https://www.youtube.com" },
+        { "header": "Referer", "operation": "set", "value": "https://www.youtube.com/" }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||googlevideo.com/videoplayback*",
+      "excludedInitiatorDomains": ["youtube-nocookie.com"],
+      "resourceTypes": ["media", "xmlhttprequest", "other"]
+    }
+  }
+]

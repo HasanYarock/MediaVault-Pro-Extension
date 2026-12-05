@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>MediaVault Pro Offscreen Engine</title></head>
+<body>
+  <!-- Bundled offline vendor engines (relative to extension/src/offscreen.html -> ../vendor/) -->
+  <script src="../vendor/mux-mp4.min.js"></script>
+  <script src="../vendor/mediabunny.min.js"></script>
+  <script src="../vendor/lame.min.js"></script>
+  <script src="../vendor/client-zip.js"></script>
+  <script src="../vendor/subsrt.bundle.js"></script>
+
+  <!-- Core libraries -->
+  <script src="lib/media-detect.js"></script>
+  <script src="lib/filename.js"></script>
+  <script src="lib/messaging.js"></script>
+  <script src="lib/dnr-manager.js"></script>
+  <script src="lib/opfs-store.js"></script>
+  <script src="lib/retry.js"></script>
+  <script src="lib/hls-parse.js"></script>
+  <script src="lib/dash-parse.js"></script>
+  <script src="lib/mp4-flat.js"></script>
+  <script src="lib/mux-engine.js"></script>
+  <script src="workers/mux-worker.js"></script>
+  <script src="lib/audio-convert.js"></script>
+  <script src="lib/zip-bundle.js"></script>
+
+  <!-- Site extractors -->
+  <script src="extractors/generic.js"></script>
+  <script src="extractors/youtube.js"></script>
+  <script src="extractors/registry.js"></script>
+
+  <!-- Main Offscreen job runner -->
+  <script src="offscreen.js"></script>
+</body>
+</html>

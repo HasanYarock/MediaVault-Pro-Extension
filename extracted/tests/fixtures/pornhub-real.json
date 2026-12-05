@@ -1,0 +1,47 @@
+{
+ "note": "real pornhub mediaDefinitions (2026-12-04)",
+ "title": "This Lego forklift has the power to lift your coronavirus depression",
+ "video_id": null,
+ "mediaDefinitions": [
+  {
+   "quality": "1080",
+   "height": 1080,
+   "format": "hls",
+   "videoUrl": "https://hv-h.phncdn.com/hls/videos/202003/24/296184861/1080P_8000K_296184861.mp4/master.m3u8?h=yUbIo2%2BxxG%2BPc6cGrUj1cYzyIPE%3D&e=1796385021&f=1",
+   "remote": null,
+   "group": 1
+  },
+  {
+   "quality": "240",
+   "height": 240,
+   "format": "hls",
+   "videoUrl": "https://hv-h.phncdn.com/hls/videos/202003/24/296184861/240P_400K_296184861.mp4/master.m3u8?h=iDpu%2BwJo%2FgZrSXtx3d3HYj3Xpuc%3D&e=1796385021&f=1",
+   "remote": null,
+   "group": 1
+  },
+  {
+   "quality": "480",
+   "height": 480,
+   "format": "hls",
+   "videoUrl": "https://hv-h.phncdn.com/hls/videos/202003/24/296184861/480P_2000K_296184861.mp4/master.m3u8?h=R11VPm29%2FoPY4oX4WAC3ra3IqlA%3D&e=1796385021&f=1",
+   "remote": null,
+   "group": 1
+  },
+  {
+   "quality": "720",
+   "height": 720,
+   "format": "hls",
+   "videoUrl": "https://hv-h.phncdn.com/hls/videos/202003/24/296184861/720P_4000K_296184861.mp4/master.m3u8?h=gH8PxgUV%2FWsG%2Bsc3fHe0y6vlgZk%3D&e=1796385021&f=1",
+   "remote": null,
+   "group": 1
+  },
+  {
+   "quality": [],
+   "height": 1080,
+   "format": "mp4",
+   "videoUrl": "https://www.pornhub.com/video/get_media?s=eyJrIjoiOTZjMWJhZGJlM2EyMGUzODFhMDhmZTJmNzkxMzQ5Y2Q0MWM1OGFkZTFlMmQxN2IzODZkZTNhNDg1MDVkMGZkYSIsInQiOjE3OTYzODE0MjF9&v=ph5e79d0527ffae&e=0&t=p",
+   "remote": true,
+   "group": 1
+  }
+ ]
+}
