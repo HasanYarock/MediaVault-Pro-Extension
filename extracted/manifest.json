@@ -1,0 +1,114 @@
+{
+  "manifest_version": 3,
+  "name": "MediaVault Pro — Evrensel Medya İndirici & Dönüştürücü",
+  "version": "3.2.1",
+  "default_locale": "tr",
+  "description": "%100 tarayıcı içi YouTube (4K/Çoklu Ses), HLS/DASH (AES-128 & Auto-Mux), MSE yakalama ve tek tıkla MP4/MKV/WebM/MP3/M4A/OPUS/WAV/ZIP dönüştürücü.",
+  "minimum_chrome_version": "116",
+  "offline_enabled": true,
+  "permissions": [
+    "downloads",
+    "storage",
+    "unlimitedStorage",
+    "alarms",
+    "tabs",
+    "webRequest",
+    "webNavigation",
+    "sidePanel",
+    "offscreen",
+    "declarativeNetRequest",
+    "declarativeNetRequestWithHostAccess",
+    "scripting",
+    "activeTab",
+    "contextMenus",
+    "notifications"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
+  },
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "action": {
+    "default_popup": "src/popup.html",
+    "default_title": "MediaVault Pro",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "src/sidepanel.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "src/extractors/tube.js",
+        "src/inject-main.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    },
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "src/lib/media-detect.js",
+        "src/lib/site-profiles.js",
+        "src/lib/capture-rules.js",
+        "src/lib/media-resolver.js",
+        "src/lib/aggregator.js",
+        "src/lib/filename.js",
+        "src/lib/messaging.js",
+        "src/extractors/generic.js",
+        "src/extractors/social.js",
+        "src/lib/card-core.js",
+        "src/extractors/registry.js",
+        "src/content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "src/inject-main.js",
+        "vendor/*"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "referer-rules",
+        "enabled": true,
+        "path": "rules/referer.json"
+      }
+    ]
+  },
+  "sandbox": {
+    "pages": [
+      "src/sandbox/sandbox.html"
+    ]
+  }
+}

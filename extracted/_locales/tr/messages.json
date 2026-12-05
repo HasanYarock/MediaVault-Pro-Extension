@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "MediaVault Pro — Evrensel Medya İndirici & Dönüştürücü"
+  },
+  "extDescription": {
+    "message": "4K YouTube, HLS (.m3u8), DASH (.mpd), harici ses otomatik birleştirme ve MP4/MKV/WebM/MP3/M4A/OPUS/WAV/ZIP dönüştürücü."
+  },
+  "drmUnsupported": {
+    "message": "DRM korumalı içerik desteklenmiyor"
+  }
+}

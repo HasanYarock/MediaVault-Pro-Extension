@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "MediaVault Pro — Universal Media Downloader & Converter"
+  },
+  "extDescription": {
+    "message": "4K YouTube, HLS (.m3u8), DASH (.mpd), automatic external audio muxing, and one-click MP4/MKV/WebM/MP3/M4A/OPUS/WAV/ZIP converter."
+  },
+  "drmUnsupported": {
+    "message": "DRM korumalı içerik desteklenmiyor"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "mediavault-e2e-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:unit": "node aggregator.unit.mjs",
+    "test:fb": "node facebook.stage.mjs",
+    "test:ig": "node instagram.stage.mjs",
+    "test:aggregate": "node aggregate-prefetch.stage.mjs",
+    "test:thumb": "node thumbnail.stage.mjs",
+    "test": "node run-all.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^23.11.1"
+  }
+}

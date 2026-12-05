@@ -1,0 +1,47 @@
+{
+ "note": "xhamster cipher regression vectors. Generated from the REFERENCE byte-generator semantics (yt-dlp _ByteGenerator) for all 7 algorithms; plaintext is what the site must produce for the given ciphertext.",
+ "vectors": [
+  {
+   "algo": 1,
+   "seed": -1331860615,
+   "plain": "https://video-nss-h.xhcdn.com/60717356==,1999951810/media=hls4/multi=854x480:480p/480p.h264.mp4.m3u8",
+   "hex": "01796b9db0ec6722cd8bcdc56eda72da60cf52bc7aa70e4e63306fd9b59205edfa9da094a91302c1eead21b75c600a671c79a647184c72f64285423e98fd7646d9e39b6dd4b13fe294050f1fb5946fc675da8b2a79644c52b5b837d4790e5dfafb5dbfd6f709404325"
+  },
+  {
+   "algo": 2,
+   "seed": 1258326099,
+   "plain": "https://video-nss-h.xhcdn.com/68707215==,2043387527/media=hls4/multi=854x480:480p/480p.h264.mp4.m3u8",
+   "hex": "025388004bfe722a0a3087cdbab40c65efa54b4bbeb0513e6605442faf4131ecfe00ca078bfdaf0034902a6c2eb98f11efaf4df4e837ad70d43e05898d07f429ac3c08b094507e51cab97fdeb78cfe9a9f6da7787f6767ea2d899c065db2dda9cc8e72b39ab0ee0958"
+  },
+  {
+   "algo": 3,
+   "seed": -844385151,
+   "plain": "https://video-nss-h.xhcdn.com/12633037==,1918102983/media=hls4/multi=854x480:480p/480p.h264.mp4.m3u8",
+   "hex": "0381b4abcdc0be34e3c15be8a6241684264c534d59d851ebd606a923edab7d50aa9b2f28e4a7c5020516993ad607d6ed45e482523910174bb072020ca1de6ff018716e71eed9a5aada718ed1dc81ef03ad864b55a9e2f18b1f9d20f93ae200b33f61c9008b9a189cb1"
+  },
+  {
+   "algo": 4,
+   "seed": 644549944,
+   "plain": "https://video-nss-h.xhcdn.com/12169594==,179874664/media=hls4/multi=854x480:480p/480p.h264.mp4.m3u8",
+   "hex": "04380d6b26082c179ea913641639d877e8c73080a92c69b41cd29e2e1c33f52520bc9cf07854ad11a5d7c22f59f0b0bdac632fa38365853821bece1bc19558fe052503b16eaa9be4c5a57af253c894b14ca61898609d6e33bc37effb2751ece5982a05d299e18346"
+  },
+  {
+   "algo": 5,
+   "seed": -1876192373,
+   "plain": "https://video-nss-h.xhcdn.com/83634886==,64427653/media=hls4/multi=854x480:480p/480p.h264.mp4.m3u8",
+   "hex": "058b932b90adf3065bd712ea8fb1fe7025bda2b9347780f5bf6e9177479df9f5d6e1d1bf687c823269d077648fa742016f5df7453b8c6f1e212356d7b1b463f12c31933caa17c6a3b65fb53cfd5d763bd1ec0b02a537ef0c0a1f4772ad6baaecb834513fc2037f"
+  },
+  {
+   "algo": 6,
+   "seed": 1630219151,
+   "plain": "https://video-nss-h.xhcdn.com/04785236==,816938252/media=hls4/multi=854x480:480p/480p.h264.mp4.m3u8",
+   "hex": "068f2b2b617306b86b3c4ffb423986653268a4757d46a8d908b00c626709e162746a28fb9ab2ce6456ccf053fe486b4752fb493f1b386a281ed5f36840297326684e9f10b4775b6e59056ed82ded62a21c425f3e0f67963b2b7705b956df5849fb3d2fcf7628f20c"
+  },
+  {
+   "algo": 7,
+   "seed": 1194466496,
+   "plain": "https://video-nss-h.xhcdn.com/80479378==,129203733/media=hls4/multi=854x480:480p/480p.h264.mp4.m3u8",
+   "hex": "07c01c324745d9d246de026a5f1c64519d35e25f36d1afea37581b2eae4cc9333debad2d9bd42f0d090065677f16b8741c9d529c195a11a5c29a158bffd88b946ffc335dcb5ae85ab35f82668377f669e315a4bedb7f776eca08ddca899b33d985b9931e37f1ce8c"
+  }
+ ]
+}
