@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "MediaVault Pro — Evrensel Medya İndirici & Dönüştürücü",
-  "version": "3.2.0",
+  "version": "3.2.1",
   "default_locale": "tr",
   "description": "%100 tarayıcı içi YouTube (4K/Çoklu Ses), HLS/DASH (AES-128 & Auto-Mux), MSE yakalama ve tek tıkla MP4/MKV/WebM/MP3/M4A/OPUS/WAV/ZIP dönüştürücü.",
   "minimum_chrome_version": "116",
